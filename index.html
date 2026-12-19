@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b24">
+<!--
+    ONE-PRODUCT PAGE TEMPLATE v3: Aisle Shop News edition (single file)
+    1. Edit the CONFIG object in the <script> at the bottom. It holds all content, colors, links and policy details.
+    2. Put images in an /images folder beside this file (or change the paths in CONFIG).
+    3. Upload index.html + the images folder (logo files are included; add your product photos and /videos/product-demo.mp4). For the contact form, set CONFIG.inquiry.endpoint (see notes there).
+    Keep the static tags below in step with CONFIG.meta so crawlers that skip JavaScript see them.
+-->
+<title>Aisle Shop News | Promotional Campaign Presents: D. Thomas Sounds!</title>
+<meta name="description" content="Discover Demetrius Thomas, a Detroit independent artist creating steel tongue drum music, ambient soundscapes, trance, and meditative listening on SoundCloud.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aisle Shop News">
+<meta property="og:title" content="Aisle Shop News | Promotional Campaign Presents: D. Thomas Sounds!">
+<meta property="og:description" content="Meet Detroit artist Demetrius Thomas. Explore steel tongue drum, ambient, trance, and therapeutic sound, straight from your device.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABgFBMVEX///////7///n//v///v7//v3//f3/+/v+///+/v/9/v/9//j9/f/8/f/9/f79+/r99e36/Pn0/vz3+fj39vjz9vb09PTz8fPu8fXx7vL86+L44ub64c7u7PLo6fTp4vTi4fXl2uv617r1ydL0xY/az+zI0PbWwujBwO/5tmf5tVz7tVv6tFv5tFv6tFr6rX/5sFHyuJX2slvrqWjWrpakrfHnm37UmlvTm17Tml3TmlzTmFnSmlzRllj8ipTqiY36gYjnf438d4L9c3/8b3vlc4uvmOLDmaG1lMa1g6CXheCWctNaivRGeu81cfIxbvIybfEwbfItb/X4anX2YmH2Xl7lY4HdXH7ZWX/WWYDWWH/LWoWPYsngVnbVU3vhS3HeP2vUVH2UTbOBR82BRMl3Rs98Q8x6P8t3OsZ6NK51NsdzKqw4aewta/InZ/EhY/JQRdpkNM1fMM1dLc1bLM5aLM5ZK81VLM9aKs1ZKs1YKs5bKMxYKc1WKM1UIspKEsEP6SWjAAAGl0lEQVR42rWXi1faWBDGLzYgQUCsMREQUBECdOtKWxbLQuqDpaygCCq+wBdVRCzysLQ+wH99594ECA+3p+7Zr0fsQeaX+WYmlwlC/68oFaKo/xIve32JXiGTV/Ca4PdLr28SVpZWlswvzYFC3hVhSVjxvtjEsLCEJQy/1AIF18cA1QsBKmRfgfgVO1K9uAt2QRDsv1gCWo+lpUXCsIEUQKHEUvz8knp9+/9avVar1avBCdWJVFL/Hg4vessMz/MOGyO9qdcr4dVgmpqaMhkw4vk0IHzUEcnk8vnLfP4iF3M5ndNWBj5vmJ1zzy8sLMy752aBoXzm8lrEuDL5KwjN5SuVWqPZbJSvN9bjvjk3xL71gIDimTMMJkDN+MxVPpfLXVRqj43H+/rt7e3DQ7m0Hgr537978+YtiDDcU4MIWjQauRTD643Hux93RPX6QyXkXwwGA/53hIAh8wuz/QRIP3aVy33JXdUarWis+0qhcOgP+gNB//u3EsLj6SfQr3D8BVy+8SgLv7uvFgqEEPAHg+0kgNDjArpP4vPVxp1c9z8KRCEgBAIywrzboKC6+hch8bXO5W9roG9XIqAQ7CUszMlT0KOZfE98vUlUlHRGAIFgoEWY9xhkNwhNxwBwUe3Ef2vGIlhRUS0TnRy66qhHDpxApUHib7GqTRf8YWREMTQyNDRkK0AKi4uLASilvwX4XSk7uNYuc7kr6fpi7s2Inl+z2aI8F41yM4ViMQT6ExPet8rQ9kAjC25g7ZHEP2bWYrG1WDOCYk9Ox1OMLRYBkIl9nvN6F//8GGhNlKyTesRDAqKB+mPNQt6sRNC0i2H4GZbnJ2aKDvLmh9Bi20QXAPewdn8nAqb1vEunq0SGZIACr3fYR5R/AABEUpBV8RWCHlyJFQSADVWeLJDBkMxCkUeZQxMiAKkK8mEczeRzVbECBBCJjDLVyIhrzWqJ8mw0ymIA/8EgAnArZQAt/DC5i3xrfjCAYZQWAFhtHGezsFbbOAYwjFgDTAAPHvkkcbkvkgMRcN60clVswcUXY2yh0G1B9ACzDOFqtcYXJxlU5IC1jMUIgMi5Y+YsymZiLBQRRf82tDPwv5FqSNO+jXVoQyYvlUAEIDSGLRiNLGvk2EluwnxsVyvhq+VT6KN0T/1GHGiRc2N9HQYpdtkFyFRsOIO1Ju94iLKHaQ4AOmHbhJZ2tkNwOMEs4buRQjrkwwA8B7W75wCGNAG8lgA723BXBd+J50EbwF/ddgDTo5yRlSxwFo7ljNjCa/wFAwBMAIDYw7YFJteotwC3jrHYuVUqojn9YWJ5mcUA7xLJABM+BltTSOvEIqJI87Z9kjjGzpszUhvtJ5+44yyxsLRjFgFACOF4CqRGOtxGLZr+cd8BjFttxILNMTFu5l6bzcQCw1ASYHsnM63QtA8DHYwD0p03v3UyiKzhORjhxuxY7AQB2L0GCZDNnlkVemQW4B1KrRW/FOJtD3XHSOUJWxixTCyfnJxkjWQOUMtCdm//dNeAd5cVcXVSkyx85Yf7dgYuF4ctWMaXT7LHu8wYAZjtw2g5u3dwsH+wn4WNpQ0QbThLLQLUYHyMbQGOAYDU5gM7+dzy0f4BaD/rVQ+DBcHUOdQmN76WH+oSwGjsBiAOAMOqDmBLUPd8M2pQ/CZRfoBePDZEQK0XoOpksBvGax8l34Cxh0SqfP/QqPAwfzB+DhvLsWYsiFSZR8npbfyECafpcP/eSOviQLguNytWzgLCU2w0jvUufR8wYG81LPQtSpDCTSKZSl6XK+ctnaXTf/UIOzhNr24J/XufRgMpJJMpyKL8vYG3m+/Voz7hCuytrm4NWDw1aDqZBEIykUolrrE2U2e7+z0SE1gNmwdsrjBMNxiQ3MQvKfidymRJ0btE4gfv3jpo5Uayo83k9eFeL+F0d3WgAyX8U2t0PYTUeV8Ku2GSwOBtlUbjME4JOeGsm3BK4lf7n19Us3OzsMDScDzcfE3ITGweyglifLhvd1eiKY/bgw85Wo18iVInic3U9Vn2oI2A+sH1BxVg1u32kFNODd2MlwCRaBGSmQNA4A7uhldWw1vCgA5SyDDnhgVYIR1QzngJjIjaTKTWz/azR0d76XB4KyzYqcHPLgbTaHuiaIxYL92USl+Jbm6uM58FLLuZeuYZVCH9tLZehCacvnh8fWMDdvW4z2nVINWwWryfBkvR/RChJSelhpm0TjI6/GeKJk/Rv/DkRWt1rYNbo9PRL3tiU9NY6p9+7h/cxIxX9kPd9QAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="pp-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@300;400;500;600;700&display=swap">
+
+<style>
+:root{color-scheme:light}
+html{scroll-behavior:smooth;background:#f5f4ef}
+html.pp-lock{overflow:hidden}
+body{margin:0}
+.pp{--pp-bg:#f5f4ef;--pp-surface:#e9eee8;--pp-text:#17252a;--pp-muted:#56686b;--pp-accent:#167d71;--pp-on-accent:#fff;--pp-blue:#477c88;--pp-coral:#d17e5b;--pp-orange:#dbb65a;--pp-shade:#101b24;--pp-radius:14px;
+    --pp-font-display:Georgia,serif;--pp-font-body:system-ui,sans-serif;
+    --pp-line:color-mix(in srgb,var(--pp-text) 12%,transparent);
+    --pp-gap:clamp(3.75rem,7vw,6.5rem);--pp-stack:clamp(2rem,4vw,3rem);--pp-hdr:4.25rem;
+    background:var(--pp-bg);color:var(--pp-text);font-family:var(--pp-font-body);font-size:1.0625rem;line-height:1.65;min-height:100vh;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.pp *,.pp *::before,.pp *::after{box-sizing:border-box}
+.pp img{display:block;max-width:100%}
+.pp h1,.pp h2,.pp h3,.pp blockquote,.pp p,.pp ol,.pp ul,.pp dl{margin:0}
+.pp a{color:inherit}
+.pp.has-banner{--pp-hdr:6.4rem}
+.pp [id]{scroll-margin-top:calc(var(--pp-hdr) + 1.25rem)}
+.pp :focus-visible{outline:2px solid var(--pp-accent);outline-offset:3px}
+.pp-hero :focus-visible,.pp-header:not(.is-stuck):not(.is-open) :focus-visible{outline-color:#fff}
+.pp-defs{position:absolute;width:0;height:0;overflow:hidden}
+.icon{width:1.1em;height:1.1em;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em}
+.pp-skip{position:fixed;left:1rem;top:-4rem;z-index:100;background:var(--pp-accent);color:var(--pp-on-accent);padding:.6rem 1rem;border-radius:8px;font-weight:600;transition:top .2s}
+.pp-skip:focus{top:1rem}
+.pp-wrap{max-width:72rem;margin:0 auto;padding-inline:1.5rem}
+.pp-narrow{max-width:46rem}
+.pp-muted{color:var(--pp-muted)}
+
+/* type */
+.pp-eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pp-eyebrow,var(--pp-accent));font-weight:700}
+.pp-h2{font-family:var(--pp-font-display);font-weight:500;font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+.pp-h3{font-family:var(--pp-font-display);font-weight:500;font-size:1.7rem;line-height:1.2}
+.pp-accent{color:var(--pp-accent);font-style:italic}
+.pp-lede{color:var(--pp-muted);font-size:1.15rem;max-width:38rem}
+.pp-lede strong,.pp-offer strong{color:var(--pp-text)}
+.pp-micro{color:var(--pp-muted);font-size:.92rem}
+.pp-quiet{text-underline-offset:4px;opacity:.9;font-size:.95rem}.pp-quiet:hover{opacity:1}
+
+/* rhythm: every stack uses one gap scale */
+.pp-head{display:grid;gap:.9rem;justify-items:start}
+.pp-head--center{justify-items:center;text-align:center}
+.pp-head--center .pp-lede{margin-inline:auto}
+.pp-stack{display:grid;gap:var(--pp-stack)}
+.pp-textcol{display:grid;gap:1.5rem;align-content:center;justify-items:start}
+.pp-actions{display:flex;flex-wrap:wrap;gap:.75rem 1rem;justify-content:center;align-items:center}
+.pp-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:center}
+
+/* buttons + price */
+.pp-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.75rem;background:var(--pp-accent);color:var(--pp-on-accent);border:1px solid var(--pp-accent);border-radius:var(--pp-radius);padding:.6rem 1.5rem;font:600 .95rem/1.2 var(--pp-font-body);text-decoration:none;white-space:nowrap;cursor:pointer;box-shadow:0 6px 18px color-mix(in srgb,var(--pp-accent) 28%,transparent);transition:transform .2s,filter .2s,border-color .2s,box-shadow .2s}
+.pp-btn:hover{transform:translateY(-1px);filter:brightness(1.1);box-shadow:0 10px 24px color-mix(in srgb,var(--pp-accent) 36%,transparent)}
+.pp-btn:disabled{opacity:.6;cursor:wait;transform:none}
+.pp-btn--lg{min-height:3.4rem;padding:.85rem 2.1rem;font-size:1.05rem}
+.pp-btn--ghost{background:transparent;color:var(--pp-text);border-color:color-mix(in srgb,var(--pp-text) 28%,transparent);box-shadow:none}
+.pp-btn--ghost:hover{border-color:var(--pp-accent);box-shadow:none;filter:none}
+.pp .pp-btn{color:var(--pp-on-accent)}
+.pp .pp-btn--ghost{color:var(--pp-text)}
+.pp-price{display:flex;flex-wrap:wrap;gap:.25rem .9rem;align-items:baseline;justify-content:center}
+.pp-price__now{font-size:1.5rem;font-weight:600}.pp-price__was{color:var(--pp-muted)}.pp-price__note{color:var(--pp-muted);font-size:.95rem}
+
+/* header: transparent over the hero, white once scrolled */
+.pp-header{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;--pp-ul:var(--pp-orange);border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
+.pp-header.is-stuck,.pp-header.is-open{color:var(--pp-text);--pp-ul:var(--pp-accent);background:color-mix(in srgb,var(--pp-bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--pp-line)}
+.pp-header__in{height:4.25rem;display:flex;align-items:center;gap:1.5rem}
+.pp-logo{display:flex;align-items:center;margin-right:auto;background:#fff;border-radius:14px;padding:.2rem .4rem;box-shadow:0 2px 12px rgb(20 10 50/.2)}
+.pp-logo img{height:2.5rem;width:auto}
+@media(min-width:52rem){.pp-logo img{height:3.1rem}}
+.pp-links{display:flex;align-items:center;gap:1.75rem}
+.pp-links a:not(.pp-btn){text-decoration:none;font-size:.95rem;color:inherit;opacity:.85;padding:.25rem 0;border-bottom:2px solid transparent;transition:opacity .2s,border-color .2s}
+.pp-links a:not(.pp-btn):hover,.pp-links a[aria-current=true]{opacity:1;border-color:var(--pp-ul)}
+.pp-account{font-size:.9rem;text-decoration:none;color:inherit;opacity:.85}.pp-account:hover{opacity:1}
+.pp-menu-btn{display:none;background:none;border:1px solid color-mix(in srgb,currentColor 35%,transparent);color:inherit;border-radius:10px;width:2.6rem;height:2.6rem;cursor:pointer;align-items:center;justify-content:center}
+@media(max-width:52rem){
+    .pp-menu-btn{display:inline-flex}.pp-account{display:none}
+    .pp-links{display:none;position:absolute;inset:var(--pp-hdr) 0 auto 0;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.5rem 1.5rem;background:var(--pp-bg);border-bottom:1px solid var(--pp-line)}
+    .pp-header.is-open .pp-links{display:flex}
+    .pp-links a:not(.pp-btn){padding:.95rem 0;border-bottom:1px solid var(--pp-line)}
+    .pp-links .pp-btn{margin-top:1rem}
+}
+
+/* hero (always a dark brand band so the photo and video read clearly) */
+.pp-hero{position:relative;display:grid;align-items:center;overflow:hidden;min-height:min(100svh,52rem);color:#fff;--pp-text:#fff;--pp-muted:#ddd8f2;--pp-line:rgb(255 255 255/.22);--pp-eyebrow:#ffc88a;background:var(--pp-shade)}
+.pp-hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.pp-hero__shade{position:absolute;inset:0;background:linear-gradient(135deg,color-mix(in srgb,var(--pp-shade) 90%,transparent),color-mix(in srgb,var(--pp-shade) 58%,transparent))}
+.pp-hero__grid{position:relative;display:grid;gap:var(--pp-stack);align-items:center;padding-block:calc(var(--pp-hdr) + clamp(2rem,5vw,3.5rem)) clamp(3rem,6vw,4.5rem)}
+@media(min-width:60rem){.pp-hero.has-media .pp-hero__grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2.5rem,5vw,4.5rem)}}
+.pp-hero__copy{display:grid;gap:1.25rem;justify-items:center;text-align:center}
+.pp-hero.has-media .pp-hero__copy,.pp-hero.is-left .pp-hero__copy{justify-items:start;text-align:left}
+.pp-hero.has-media .pp-actions,.pp-hero.is-left .pp-actions,.pp-hero.has-media .pp-meta,.pp-hero.is-left .pp-meta,.pp-hero.has-media .pp-price,.pp-hero.is-left .pp-price{justify-content:flex-start}
+.pp-hero h1{font-family:var(--pp-font-display);font-weight:500;font-size:clamp(2.4rem,4.9vw,4.25rem);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.pp-hero__sub{color:var(--pp-muted);font-size:clamp(1.05rem,1.8vw,1.25rem);max-width:36rem}
+.pp-offer{color:var(--pp-muted)}
+@media(max-width:36rem){.pp-actions{display:grid;grid-template-columns:1fr;width:100%}.pp-actions .pp-btn{width:100%}}
+
+/* video card */
+.pp-vcard{display:grid;gap:1rem;border:1px solid var(--pp-line);background:rgb(255 255 255/.08);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:24px;padding:1.25rem;min-width:0}
+.pp-vcard.is-bare{background:none;border:0;padding:0;backdrop-filter:none}
+.pp-vcard__head{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.pp-small{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pp-muted);font-weight:700}
+.pp-tag{font-size:.75rem;border:1px solid var(--pp-orange);color:var(--pp-orange);border-radius:999px;padding:.1rem .7rem;font-weight:600}
+.pp-vcard.is-bare .pp-tag{color:var(--pp-accent);border-color:var(--pp-accent)}
+.pp-video{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0b0620}
+.pp-video video,.pp-video iframe,.pp-video__facade{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.pp-video video{object-fit:cover;background:#0b0620}
+.pp-video__facade{padding:0;background:#0b0620;cursor:pointer;color:#fff}
+.pp-video__facade img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .2s,transform .4s}
+.pp-video__facade:hover img{opacity:1;transform:scale(1.03)}
+.pp-video__btn{position:absolute;inset:0;margin:auto;width:4.5rem;height:4.5rem;border-radius:50%;display:grid;place-items:center;background:var(--pp-accent);box-shadow:0 8px 28px rgb(0 0 0/.4)}
+.pp-video__btn .icon{width:1.7rem;height:1.7rem;margin-left:.15rem}
+.pp-video__fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1.5rem;color:#fff;background:#0b0620}
+.pp-video__fallback img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+.pp-video__fallback p{position:relative;font-size:.95rem}
+.pp-vcard__cap{color:var(--pp-muted);font-size:.92rem}
+
+/* scrolling banner: two identical groups side by side; the track slides exactly one group width, then loops with no visible reset */
+.pp-banner{position:relative;height:2.15rem;overflow:hidden;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,color-mix(in srgb,var(--pp-blue) 78%,#0b0620),color-mix(in srgb,var(--pp-accent) 82%,#0b0620) 38%,color-mix(in srgb,var(--pp-coral) 70%,#0b0620) 72%,color-mix(in srgb,var(--pp-orange) 72%,#0b0620))}
+.pp-banner__track{display:flex;width:max-content;will-change:transform;animation:pp-marquee var(--pp-banner-dur,30s) linear infinite}
+.pp-banner:hover .pp-banner__track,.pp-banner.is-paused .pp-banner__track{animation-play-state:paused}
+.pp-banner__group{display:flex;flex:none;align-items:center;gap:2.25rem;padding:0 2.25rem 0 0;margin:0;list-style:none;white-space:nowrap}
+.pp-banner__group li{display:flex;align-items:center;gap:.65rem;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.pp-banner__group li::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:var(--pp-orange);flex:none}
+.pp-banner__group li:nth-child(3n+1)::before{background:var(--pp-coral)}
+.pp-banner__group li:nth-child(3n+2)::before{background:#8fb1ff}
+.pp-banner__pause{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);width:1.5rem;height:1.5rem;border-radius:50%;border:0;background:rgb(11 6 32/.55);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.pp-banner__pause .icon{width:.75rem;height:.75rem}
+.pp-banner__pause[aria-pressed=false] .pp-bp-play,.pp-banner__pause[aria-pressed=true] .pp-bp-pause{display:none}
+@keyframes pp-marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media(prefers-reduced-motion:reduce){.pp-banner__track{animation:none;width:100%;justify-content:center}.pp-banner__group[aria-hidden]{display:none}.pp-banner__group{padding:0}.pp-banner__group li[data-rep]{display:none}.pp-banner__pause{display:none}}
+
+/* highlights strip */
+.pp-strip{list-style:none;margin:0 auto;padding:1.25rem 1.5rem;max-width:72rem;display:flex;flex-wrap:wrap;gap:.6rem 2.25rem;justify-content:center;font-size:.95rem}
+.pp-strip li{display:flex;align-items:center;gap:.5rem}
+.pp-strip li:nth-child(4n+1) .icon{color:var(--pp-accent)}.pp-strip li:nth-child(4n+2) .icon{color:var(--pp-blue)}.pp-strip li:nth-child(4n+3) .icon{color:var(--pp-coral)}.pp-strip li:nth-child(4n) .icon{color:var(--pp-orange)}
+.pp-strip{border-bottom:1px solid var(--pp-line);max-width:none;background:var(--pp-bg)}
+
+@media(prefers-reduced-motion:no-preference){
+    .pp-hero__img{animation:pp-settle 2.6s ease-out both}
+    .pp-hero__copy>*,.pp-vcard{animation:pp-rise .9s ease-out both}
+    .pp-hero__copy>:nth-child(2){animation-delay:.08s}.pp-hero__copy>:nth-child(3){animation-delay:.16s}.pp-hero__copy>:nth-child(4){animation-delay:.24s}.pp-hero__copy>:nth-child(5){animation-delay:.32s}.pp-hero__copy>:nth-child(6){animation-delay:.4s}.pp-vcard{animation-delay:.3s}
+    .pp-js .pp-reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+    .pp-js .pp-reveal.is-in{opacity:1;transform:none}
+}
+@keyframes pp-settle{from{transform:scale(1.08);opacity:.15}to{transform:scale(1);opacity:.55}}
+@keyframes pp-rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pp-pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+
+/* sections */
+.pp-section{padding-block:var(--pp-gap)}
+.pp-surface{background:var(--pp-surface);border-block:1px solid var(--pp-line)}
+.pp-split{display:grid;gap:var(--pp-stack);align-items:center}
+.pp-split__media{margin:0;aspect-ratio:5/4;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--pp-accent) 14%,#fff),color-mix(in srgb,var(--pp-orange) 24%,#fff));border:1px solid var(--pp-line);box-shadow:0 18px 40px rgb(40 20 100/.12)}
+.pp-split__media img{width:100%;height:100%;object-fit:cover}
+.pp-items{display:grid;gap:1.25rem;width:100%}
+.pp-items__row{border-left:3px solid var(--pp-accent);padding-left:1rem}
+.pp-items__row:nth-child(4n+2){border-color:var(--pp-blue)}.pp-items__row:nth-child(4n+3){border-color:var(--pp-coral)}.pp-items__row:nth-child(4n){border-color:var(--pp-orange)}
+.pp-items dt{font-weight:600}.pp-items dd{margin:.15rem 0 0;color:var(--pp-muted)}
+@media(min-width:52rem){.pp-split{grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem)}.pp-split.is-left .pp-split__media{order:-1}}
+
+.pp-quote{min-height:clamp(22rem,48vh,30rem);display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--pp-accent) 10%,#fff),color-mix(in srgb,var(--pp-blue) 8%,#fff))}
+.pp-quote__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.12;filter:grayscale(1)}
+.pp-quote__inner{position:relative;display:grid;gap:1.25rem;justify-items:center;text-align:center}
+.pp-quote blockquote{font-family:var(--pp-font-display);font-style:italic;font-size:clamp(2rem,5.5vw,4rem);line-height:1.15;text-wrap:balance}
+.pp-quote .pp-lede{margin-inline:auto}
+
+.pp-features,.pp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem;list-style:none;padding:0}
+.pp-features__item,.pp-steps li{display:grid;gap:.6rem;align-content:start;border-top:3px solid var(--pp-accent);padding-top:1.25rem}
+.pp-features__item:nth-child(4n+2),.pp-steps li:nth-child(4n+2){border-color:var(--pp-blue)}.pp-features__item:nth-child(4n+3),.pp-steps li:nth-child(4n+3){border-color:var(--pp-coral)}.pp-features__item:nth-child(4n),.pp-steps li:nth-child(4n){border-color:var(--pp-orange)}
+.pp-features h3,.pp-steps h3{font-size:1.1rem;font-weight:600;font-family:var(--pp-font-body)}
+.pp-features p,.pp-steps p{color:var(--pp-muted)}
+.pp-features .icon,.pp-steps .icon{width:1.6rem;height:1.6rem;color:var(--pp-accent)}
+.pp-stepnum{font-family:var(--pp-font-display);font-size:2.1rem;line-height:1;color:color-mix(in srgb,var(--pp-text) 30%,transparent)}
+
+.pp-columns{display:grid;gap:var(--pp-stack)}
+@media(min-width:52rem){.pp-columns{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:clamp(3rem,6vw,5rem)}}
+.pp-colbox{display:grid;gap:1rem;align-content:start}
+.pp-colbox .pp-h3{font-size:1.45rem}
+.pp-list{list-style:none;padding:0;display:grid;gap:.8rem}
+.pp-list li{padding-left:1.25rem;position:relative}
+.pp-list li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--pp-accent)}
+
+.pp-specs{width:100%}
+.pp-specs>div{display:grid;grid-template-columns:1fr 2fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--pp-line)}
+.pp-specs>div:last-child{border-bottom:1px solid var(--pp-line)}
+.pp-specs dt{color:var(--pp-muted)}.pp-specs dd{margin:0}
+
+.pp-reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem}
+.pp-reviews figure{margin:0;display:grid;gap:1rem;align-content:start;border-top:3px solid var(--pp-accent);padding-top:1.25rem}
+.pp-reviews blockquote{font-family:var(--pp-font-display);font-size:1.3rem;line-height:1.4}
+.pp-reviews figcaption{font-size:.95rem}
+
+/* plans */
+.pp-plangroup{display:grid;gap:1.25rem;justify-items:center}
+.pp-plangroup>h3{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pp-muted)}
+.pp-plangrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,24rem));justify-content:center;gap:1.25rem;width:100%}
+.pp-plan{display:flex;flex-direction:column;gap:1rem;border:1px solid var(--pp-line);border-radius:22px;padding:1.75rem;background:var(--pp-bg);box-shadow:0 10px 30px rgb(40 20 100/.08);transition:transform .25s,border-color .25s,box-shadow .25s}
+.pp-plan:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgb(40 20 100/.14)}
+.pp-plan.is-featured{border:2px solid var(--pp-accent)}
+.pp-kicker{font-size:.72rem;letter-spacing:.14em;color:var(--pp-accent);font-weight:700;text-transform:uppercase}
+.pp-plan__name{font-family:var(--pp-font-display);font-size:1.6rem;font-weight:500}
+.pp-plan__price{font-size:2rem;font-weight:700;line-height:1.1}.pp-plan__price span{font-size:1rem;font-weight:400;color:var(--pp-muted)}
+.pp-plan__label{color:var(--pp-muted);font-size:.9rem;margin-top:-.5rem}
+.pp-plan__hl{display:grid;gap:.1rem;padding:1rem;border-radius:14px;background:color-mix(in srgb,var(--pp-accent) 8%,transparent)}
+.pp-plan__hl span{color:var(--pp-muted);font-size:.85rem}.pp-plan__hl strong{font-size:1.4rem}
+.pp-plan ul{list-style:none;padding:0;display:grid;gap:.55rem;font-size:.95rem}
+.pp-plan li{padding-left:1.4rem;position:relative}
+.pp-plan li::before{content:"";position:absolute;left:0;top:.45em;width:.7rem;height:.4rem;border-left:2px solid var(--pp-accent);border-bottom:2px solid var(--pp-accent);transform:rotate(-45deg)}
+.pp-plan__addon{border-top:1px dashed var(--pp-line);padding-top:1rem;font-size:.9rem;color:var(--pp-muted)}
+.pp-plan__addon strong{color:var(--pp-text)}
+.pp-plan .pp-btn{margin-top:auto}
+.pp-plannote{color:var(--pp-muted);font-size:.9rem;max-width:40rem;justify-self:center;text-align:center}
+
+/* outline, resources, faq */
+.pp-twocol{display:grid;gap:var(--pp-stack);align-items:start}
+@media(min-width:60rem){.pp-twocol{grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,5rem)}.pp-sticky{position:sticky;top:calc(var(--pp-hdr) + 1.25rem)}}
+.pp-panel{border:1px solid var(--pp-line);border-radius:22px;padding:1.75rem;background:var(--pp-bg);display:grid;gap:1.25rem}
+.pp-panel h3{font-family:var(--pp-font-display);font-weight:500;font-size:1.5rem}
+.pp-panel ol{list-style:none;padding:0;display:grid;gap:1.25rem;counter-reset:o}
+.pp-panel li{counter-increment:o;padding-left:3rem;position:relative}
+.pp-panel li::before{content:counter(o);position:absolute;left:0;top:0;width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center;background:var(--pp-accent);color:var(--pp-on-accent);font-weight:700;font-size:.9rem}
+.pp-panel li strong{display:block}.pp-panel li span{color:var(--pp-muted);font-size:.95rem}
+.pp-res{display:grid}
+.pp-res article{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;padding:1.25rem 0;border-top:1px solid var(--pp-line)}
+.pp-num{font-family:var(--pp-font-display);font-size:1.5rem;color:color-mix(in srgb,var(--pp-text) 30%,transparent)}
+.pp-res h3{font-size:1.1rem;font-weight:600}.pp-res p{color:var(--pp-muted)}
+.pp-resnote{display:flex;gap:.6rem;align-items:center;color:var(--pp-accent);font-weight:600;padding-top:1.25rem;border-top:1px solid var(--pp-line)}
+.pp-faqlist{border-bottom:1px solid var(--pp-line)}
+.pp-faqlist details{border-top:1px solid var(--pp-line)}
+.pp-faqlist summary{list-style:none;cursor:pointer;padding:1.15rem 2.5rem 1.15rem 0;font-weight:600;position:relative}
+.pp-faqlist summary::-webkit-details-marker{display:none}
+.pp-faqlist summary span{position:absolute;right:.25rem;top:50%;transform:translateY(-50%);color:var(--pp-accent);font-size:1.5rem;line-height:1;transition:transform .2s}
+.pp-faqlist details[open] summary span{transform:translateY(-50%) rotate(45deg)}
+.pp-faqlist details p{color:var(--pp-muted);padding:0 2.5rem 1.25rem 0}
+
+/* final call to action */
+.pp-final{position:relative;overflow:hidden;background:var(--pp-shade);color:#fff;--pp-text:#fff;--pp-muted:#ddd8f2;--pp-line:rgb(255 255 255/.22);--pp-eyebrow:#ffc88a;text-align:center}
+.pp-final .pp-accent{color:#ffc88a}
+.pp-final :focus-visible{outline-color:#fff}
+.pp-final::before,.pp-final::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.pp-final::before{width:22rem;height:22rem;left:-7rem;top:-9rem;background:var(--pp-accent);opacity:.55}
+.pp-final::after{width:20rem;height:20rem;right:-6rem;bottom:-9rem;background:var(--pp-blue);opacity:.4}
+.pp-final .pp-wrap{position:relative;display:grid;justify-items:center;gap:1.25rem}
+.pp-final .pp-lede{margin-inline:auto}
+
+/* footer */
+.pp-footer{border-top:1px solid var(--pp-line);padding:3rem 0 calc(5.5rem + env(safe-area-inset-bottom,0px));color:var(--pp-muted);font-size:.9rem;background:#fff}
+.pp-footer .pp-wrap{display:grid;gap:1.5rem}
+.pp-footer__top{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;justify-content:space-between;align-items:center;padding-bottom:1.5rem;border-bottom:1px solid var(--pp-line)}
+.pp-flogo{display:block}
+.pp-flogo img{width:clamp(9.5rem,24vw,13rem);height:auto}
+.pp-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem}
+.pp-footer__bot{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;align-items:center}
+.pp-flink{background:none;border:0;padding:.25rem 0;color:var(--pp-muted);font:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:color .2s,text-decoration-color .2s}
+.pp-flink:hover{color:var(--pp-text);text-decoration-color:var(--pp-accent)}
+.pp-fine{font-size:.8rem;max-width:60rem;opacity:.9}
+@media(min-width:52rem){.pp-footer{padding-bottom:3rem}}
+
+/* mobile buy bar */
+.pp-bar{position:fixed;inset:auto 0 0 0;z-index:60;display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--pp-bg) 94%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--pp-line);transform:translateY(110%);transition:transform .3s}
+.pp-bar.is-on{transform:none}
+.pp-bar__name{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pp-bar .pp-btn{min-height:2.6rem;padding:.5rem 1.1rem}
+@media(min-width:52rem){.pp-bar{display:none}}
+
+/* dialogs */
+.pp dialog{padding:0;border:1px solid var(--pp-line);border-radius:24px;background:var(--pp-bg);color:var(--pp-text);width:min(36rem,calc(100vw - 1.5rem));max-height:calc(100dvh - 1.5rem);overflow:hidden;box-shadow:0 30px 80px rgb(20 10 50/.35)}
+.pp dialog[open]{animation:pp-pop .25s ease}
+.pp dialog::backdrop{background:rgb(20 10 45/.58);backdrop-filter:blur(5px)}
+.pp-dlg__x{position:absolute;top:.9rem;right:.9rem;z-index:2;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--pp-line);background:var(--pp-bg);color:var(--pp-text);cursor:pointer;display:grid;place-items:center}
+.pp-dlg__x:hover{border-color:var(--pp-accent)}
+.pp-dlg__in{padding:2.25rem;overflow:auto;max-height:calc(100dvh - 1.5rem)}
+.pp-dlg__in h2{font-family:var(--pp-font-display);font-weight:500;font-size:1.9rem;line-height:1.15;margin:.5rem 0;padding-right:2.5rem}
+.pp-dlg__in>div>p,.pp-form-note{color:var(--pp-muted);font-size:.95rem}
+.pp-form{display:grid;gap:1rem;margin-top:1.5rem}
+.pp-row{display:grid;gap:1rem}@media(min-width:36rem){.pp-row{grid-template-columns:1fr 1fr}}
+.pp-field{display:grid;gap:.35rem}
+.pp-field label{font-size:.85rem;font-weight:600}
+.pp-field input,.pp-field select,.pp-field textarea{width:100%;font:inherit;color:var(--pp-text);background:var(--pp-surface);border:1px solid var(--pp-line);border-radius:12px;padding:.75rem .9rem;transition:border-color .2s,box-shadow .2s}
+.pp-field textarea{min-height:6rem;resize:vertical}
+.pp-field input:focus,.pp-field select:focus,.pp-field textarea:focus{outline:0;border-color:var(--pp-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--pp-accent) 22%,transparent)}
+.pp-field [aria-invalid=true]{border-color:#d33a2c}
+.pp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pp-err{color:#a3271a;background:#fdecea;border:1px solid #f5c2bb;border-radius:12px;padding:.7rem .9rem;font-size:.92rem}
+.pp-form-note button{background:none;border:0;padding:0;font:inherit;color:var(--pp-accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pp-ok{text-align:center;display:grid;gap:1rem;justify-items:center;padding:1.5rem 0 .5rem}
+.pp-ok__icon{width:4rem;height:4rem;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--pp-accent) 12%,transparent);color:var(--pp-accent)}
+.pp-ok__icon .icon{width:1.8rem;height:1.8rem}
+.pp-ok h2{padding:0;margin:0}
+.pp dialog.pp-pd{width:min(62rem,calc(100vw - 1.5rem));height:min(46rem,calc(100dvh - 1.5rem))}
+.pp-pd__shell{display:grid;grid-template-columns:15rem 1fr;height:100%}
+.pp-pd__nav{border-right:1px solid var(--pp-line);padding:2rem 1rem 1.5rem 1.5rem;overflow:auto;background:var(--pp-surface)}
+.pp-pd__nav [role=tablist]{display:grid;gap:.25rem;margin-top:.75rem}
+.pp-pd__tab{text-align:left;background:none;border:0;border-radius:10px;padding:.65rem .8rem;font:inherit;font-size:.95rem;color:var(--pp-muted);cursor:pointer;transition:background .2s,color .2s}
+.pp-pd__tab:hover{color:var(--pp-text)}
+.pp-pd__tab[aria-selected=true]{background:color-mix(in srgb,var(--pp-accent) 12%,transparent);color:var(--pp-accent);font-weight:600}
+.pp-pd__body{padding:2.25rem 2.5rem;overflow:auto;height:100%}
+.pp-pd__body h2{font-family:var(--pp-font-display);font-weight:500;font-size:2rem;margin-bottom:.35rem;padding-right:2.5rem}
+.pp-pd__body h3{font-size:1.05rem;margin:1.75rem 0 .4rem}
+.pp-pd__body p,.pp-pd__body li{color:color-mix(in srgb,var(--pp-text) 84%,transparent);font-size:.96rem}
+.pp-pd__body ul{padding-left:1.2rem;display:grid;gap:.45rem}
+.pp-pd__body a{color:var(--pp-accent)}
+@media(max-width:52rem){
+    .pp-pd__shell{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+    .pp-pd__nav{border-right:0;border-bottom:1px solid var(--pp-line);padding:1rem 3.5rem 1rem 1rem}
+    .pp-pd__nav .pp-eyebrow{display:none}
+    .pp-pd__nav [role=tablist]{display:flex;overflow-x:auto;margin:0;gap:.35rem}
+    .pp-pd__tab{white-space:nowrap}
+    .pp-pd__body{padding:1.5rem 1.25rem}
+    .pp-dlg__in{padding:1.5rem}
+}
+@media print{.pp-header,.pp-bar{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pp-bar{transition:none}}
+
+/* Music storefront accents: soundwave rules, record grooves, and restrained neon signal. */
+.pp-music-mark{display:inline-flex;gap:3px;align-items:center;height:24px;margin-right:.55rem;vertical-align:middle}
+.pp-music-mark i{display:block;width:3px;border-radius:9px;background:currentColor;animation:pp-wave 1.1s ease-in-out infinite alternate}
+.pp-music-mark i:nth-child(1),.pp-music-mark i:nth-child(7){height:8px}.pp-music-mark i:nth-child(2),.pp-music-mark i:nth-child(6){height:15px;animation-delay:.15s}.pp-music-mark i:nth-child(3),.pp-music-mark i:nth-child(5){height:21px;animation-delay:.3s}.pp-music-mark i:nth-child(4){height:12px;animation-delay:.45s}
+@keyframes pp-wave{to{transform:scaleY(.42);opacity:.65}}
+.pp-hero__img{filter:saturate(.7)}
+.pp-video{box-shadow:0 18px 55px rgb(0 0 0/.35);border:1px solid rgb(213 255 240/.22)}
+.pp-vcard{border-color:rgb(213 255 240/.22)}
+@media(prefers-reduced-motion:reduce){.pp-music-mark i{animation:none}}
+</style>
+</head>
+
+<body>
+<noscript><p style="padding:2rem;text-align:center;font-family:system-ui">This page needs JavaScript enabled to display.</p></noscript>
+<div id="app" class="pp"></div>
+
+<script>
+/* =====================================================================
+      CONFIG: everything about the page lives here.
+      Section types: split, quote, features, steps, plans, outline,
+      resources, columns, specs, reviews, faq. Reorder, delete or repeat.
+      Text supports **bold**; use \n for a line break in titles.
+      ===================================================================== */
+const CONFIG = {
+  brand: { name: "Aisle Shop News", logo: { mark: "https://64.media.tumblr.com/1c3ea1edfbc6f7655d80994e236ac494/7f95a740427c64cc-cb/s1280x1920/e17b32c728af4b7c9c4fae4ecb2023f99429bd75.pnj", full: "https://64.media.tumblr.com/1c3ea1edfbc6f7655d80994e236ac494/7f95a740427c64cc-cb/s1280x1920/e17b32c728af4b7c9c4fae4ecb2023f99429bd75.pnj", alt: "Aisle Shop News" } },
+  product: { name: "D. Thomas — Independent Music" },
+  site: { url: "", locale: "en-US", themeColor: "#101b24" },
+  meta: {
+    title: "Aisle Shop News | Promotional Campaign Presents: D. Thomas Sounds!",
+    description: "Discover Demetrius Thomas, a Detroit independent artist creating steel tongue drum music, ambient frequencies, trance, and meditative listening sounds.",
+    ogImage: ""
+  },
+  theme: {
+    bg: "#f5f4ef", surface: "#e9eee8", text: "#17252a", muted: "#56686b",
+    accent: "#167d71", onAccent: "#ffffff", blue: "#477c88", coral: "#d17e5b", orange: "#dbb65a",
+    shade: "#101b24", radius: "14px",
+    fontDisplay: "'DM Serif Display', Georgia, serif",
+    fontBody: "'Manrope', system-ui, sans-serif",
+    fontsHref: "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@300;400;500;600;700&display=swap",
+    reveal: true
+  },
+  nav: [ { label: "Story", href: "#why" }, { label: "About", href: "#whats-inside" }, { label: "Service", href: "#options" }, { label: "FAQ", href: "#faq" } ],
+  account: null,
+  cta: { label: "Purchase Soundtrack - $9.99", href: "https://buy.stripe.com/test_3cs4hF3GQb8aeJ23cc", newTab: true, secondary: { label: "Learn about the artist", href: "#whats-inside" } },
+  price: null,
+  inquiry: { enabled: false },
+  hero: {
+    eyebrow: "Aisle Shop News · A Media Prouction Presents:",
+    headline: "The Soothing Sounds of D. Thomas",
+    subhead: "When the days leave you mentally drained. Listen to the sounds of D. Thomas that gives you the peace of mind to relax while vibing out to the sounds of steel tongue drums played by an original self-taught Detroit-native.",
+    offer: "Experience the full in-depth plays.",
+    microcopy: "Browse, discover, & support your favorite artist.",
+    image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop stop-color='%23177970' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23101b24'/%3E%3C/radialGradient%3E%3Cpattern id='p' width='68' height='68' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0 34h68M34 0v68' stroke='%23c6e7d9' stroke-opacity='.06'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='1600' height='1000' fill='url(%23g)'/%3E%3Crect width='1600' height='1000' fill='url(%23p)'/%3E%3Cg fill='none' stroke='%23c3e4d5' stroke-opacity='.22'%3E%3Ccircle cx='1200' cy='440' r='260'/%3E%3Ccircle cx='1200' cy='440' r='210'/%3E%3Ccircle cx='1200' cy='440' r='160'/%3E%3Ccircle cx='1200' cy='440' r='110'/%3E%3C/g%3E%3C/svg%3E",
+    align: "left",
+    video: { type: "soundcloud", id: "sunset-highway", url: "https://soundcloud.com/demetrius-thomas-19/sunset-highway", title: "Sunset Highway by Demetrius Thomas — SoundCloud player", label: "Featured Media", tag: "Marketing Campaign", autoplay: true, loop: true, muted: false, caption: "Sunset Highway · Demetrius Thomas. Use the embedded SoundCloud controls to play, pause, adjust volume, or open the track on SoundCloud." }
+  },
+  banner: { enabled: true, position: "above", speed: 34, items: ["Aisle Shop News", "Marketing Platform", "Media Advertisement", "Service Provider"] },
+  strip: ["Digital entertainment", "Content marketing", "Commerce services", "US, based"],
+  sections: [
+    { type: "split", id: "why", eyebrow: "Why this sound matters", title: "It's the Joy That It Brings to Others That Have Seen Rough Days.", body: "Once you hear the emitting sounds of steel tongue drums, you best believe it can can make the most busy room feel less crowded. The rounded, resonant tone invites you to slow down and feel the sensation of relaxtion. Not a promise to fix everything—just a small, repeatable doorway back to yourself.", items: [ { title: "For the overworked", text: "Give your attention one gentle place to rest while you transition between tasks & winding down." }, { title: "For a mindful pause", text: "Let the tones accompany breathing, stretching, journaling, or a quiet cup of your favorite tea." }, { title: "For a different kind of discovery", text: "Explore a Detroit independent artist building a music catalog & a name for themself." } ], image: "https://cdn-sh1.vigbo.com/shops/70d38e72fc9792a5552e639501b9850c/products/22237555/images/3-ba1cb660bc525ed110227beda5738976.jpg", imageAlt: "Steel tongue drum", imageSide: "right" },
+    { type: "quote", quote: "“A Detroit sound that relaxes you.”", body: "A sound to return to—not because life stops moving, but because you deserve a moment to ease your mind while it does." },
+    { type: "split", id: "whats-inside", tone: "surface", eyebrow: "Meet the artist", title: "A Detroit maker with a distinct instrument.", body: "Demetrius Thomas is a born and raised detroit native based in Michigan. The artist describes himself as a self-taught steel tongue drum player creating original music pieces that reflect moments of their life into soothing sounds of relaxation, which they have showcased from playing in yoga classes; to wedding venues. In addition, with releasing a new sound of music named “Sunset Highway” along with other fan favorites like “Your Meditation” for a mindful pause and “Therapeutic Sounds by D Thomas”, so be sure to listen in to more D. Thomas sounds, which you can access via their wide playlist on Soundcloud.", items: [ { title: "The artist", text: "Demetrius Thomas · Detroit, United States." }, { title: "The instrument", text: "Steel tongue drums, described by the artist as sourced from Russia." }, { title: "More to explore", text: "The catalog includes tracks such as “Your Meditation,” “Mystic Waters,” “Shadow Work,” and “December Rain.”" } ], image: "https://cdn.canvasrebel.com/wp-content/uploads/2025/02/c-1737563584127-1737563583640_demetrius_thomas_1000003068.webp", imageAlt: "Original abstract soundwave and sunset illustration for this page; not the artist’s album cover", imageSide: "left" },
+    { type: "steps", eyebrow: "Make it a moment", title: "Make your request, whenever you need one.", items: [ { icon: "bolt", title: "Request service", text: "Hire D. Thomas sounds at your next event by submitting a service request form below." }, { icon: "lamp", title: "Set the scene", text: "Shop quality design apparel inspired by the artist." }, { icon: "heart", title: "Listen your way", text: "Request the artist to play an original D. Thomas sound during one of their LIVE streams. To get started, submit a service request form below." }, { icon: "person", title: "Keep the connection", text: "Follow D on SoundCloud and all other platforms to find new uploads and support an independent artist." } ] },
+    { type: "plans", id: "options", eyebrow: "Listen · follow · support", title: "Keep independent music in motion.", lede: "All prices shown are reflected based on the artist's business needs. Additoonal small service fees may apply viewers discretion is advised.", groups: [ { title: "How can we assist?", plans: [ { id: "stream", kicker: "LISTEN TO THE ARTIST", name: "Request for LIVE Play", price: "$4.99", per: "", priceLabel: "Times & date of availability may vary based on artist's schedule", featured: true, bullets: ["Request D. Thomas to play & LIVE stream one of their original sounds", "Fast & easy submission request", "Relaxing ambient, trance, and meditation-oriented sessions", "In addition, to chatting & chilling conversations"], buttonLabel: "Submit a Request", href: "https://buy.stripe.com/test_3cs4hF3GQb8aeJ23cc" }, { id: "follow", kicker: "REQUEST FOR ARTIST", name: "Book D. Thomas", price: "$97 for an Hour", per: "", priceLabel: "Servicing the following Venues", bullets: ["Social Gatherings / Yoga Classes", "Studio Sessions / Recordings", "Sound Bath Workshops", "Wedding / Gala"], buttonLabel: "Book Services", href: "https://buy.stripe.com/test_3cs4hF3GQb8aeJ23cc" }, { id: "follow", kicker: "BUY FROM THE ARTIST", name: "Request Custom Apparel from D. Thomas", price: "$24.99", per: "per shirt", priceLabel: "Aparel chosen & handled by artist", bullets: ["Focus on providing quality, not quanity", "Exclusive made to order design apparel"], buttonLabel: "Request for Apparel", href: "https://buy.stripe.com/test_28o01p5OYekmbwQ6ot" }, { id: "follow", kicker: "FOLLOW THE ARTIST", name: "Support D. Thomas", price: "Available to Access at Anytime", per: "", priceLabel: "On the artist’s Linktree profile", bullets: ["Access new tracks available to the public free of charge on SoundCloud", "Article blog interviews", "And additional resources"], buttonLabel: "Visit Linktree", href: "https://linktr.ee/dthomasx2010" } ] } ], note: "Disclaimer: This page is an independent digital markteing website. The following information shown here was specifically designed to provide insight and opportunity for business purposes only. This is not medical, tax and/or financial advice. In addition, any purchases made on Aisle Shop News website(s), we will earn a small commission." },
+    { type: "faq", id: "faq", tone: "surface", eyebrow: "What would you like to know", title: "Before purchasing?", items: [ { q: "Is this an album or a paid download?", a: "Both. The linked source is D. Thomas’s new orchestrated soundtrack of exclusive sounds not featured on the artist's profile on SoundCloud. The album soundtrack is listed at a value of $9.99 (service fees may be applied.), and is acessible instantly after purchase is verified and successful for direct download." }, { q: "Does the player autoplay and loop?", a: "While the feature is unavailable currently, we are in the works to developing this page to include these features. But you are free to visit the artist's SoundCloud as SoundCloud availability, and connectivity may prevent playback from starting automatically; use the visible player controls to start or repeat the track. If applicable." }, { q: "Where does the artwork come from?", a: "The featured track artwork is supplied by the artist inside the SoundCloud official player, if artwork is available for that track. This page does not claim or reproduce album art as its own." }, { q: "Can I support the artist?", a: "Yes. You can select from anyone of the artist’s selections that are available. You can request, shop, and follow, if the artist lists direct support or purchase options here, those are controlled by the artist." }, { q: "Is this music medical treatment?", a: "No. This page describes the artist's music as a soothing and unwinding listening sound. You should not treat this as therapy or a treatment for any health condition." }, { q: "Who owns the music and branding?", a: "The artist and their respective rights holders retain their rights. SoundCloud names, marks, and embedded content remain subject to their owners’ terms. This independent page does not imply sponsorship or affiliation." } ] }
+  ],
+  finalCta: { eyebrow: "Unlock exlusive healing sounds from the source", headline: "Give your next quiet moment", accent: "a soundtrack of its own.", body: "The following tracks was created by the artist's newest edition of steel tongue drums. By accessing deep meditative sounds, discover the track that puts you where you are, like a connection worth keeping.", microcopy: "Access the soothing sounds of D. Thomas; Detroit's #1 steel tongue-drum artist." },
+  business: {
+    legalName: "Aisle Shop News",
+    email: "",
+    address: "",
+    marketplace: "Media production company",
+    shipRegions: "United States",
+    handling: "3rd-Party Software",
+    returnDays: 0,
+    warrantyMonths: 0,
+    claimDays: 0,
+    governingLaw: "",
+    analytics: "",
+    affiliate: false,
+    updated: "December 14, 2026",
+    food: false,
+    shippingNote: "No physical products are sold or shipped through this independent page. Use SoundCloud for its own platform information.",
+    returnsNote: "This page does not sell downloads or physical products. Any purchase, subscription, or transaction initiated on SoundCloud is governed by SoundCloud’s and the relevant seller’s terms.",
+    returnsHow: "For SoundCloud account, subscription, or transaction questions, use SoundCloud’s official support resources. For music availability or direct support, contact the artist through channels they publish.",
+    safetyNotes: ["No physical product is offered through this page.", "Streaming availability, account features, and any support options are governed by SoundCloud and the artist’s profile settings."]
+  }
+};
+
+/* =====================================================================
+      RENDERER: you shouldn’t need to edit below this line.
+      ===================================================================== */
+(function () {
+    const C = CONFIG, T = C.theme, B = C.business, I = C.inquiry, HQ = !!(I && I.enabled);
+    const app = document.getElementById("app");
+    const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    const br = (s) => rich(s).split("\n").join("<br>");
+    const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const abs = (p) => new URL(p, location.href).href;
+
+    /* ---------- icons ---------- */
+    const ICONS = {
+        arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>', check: '<path d="m5 12 4 4L19 6"/>',
+        target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 8-8M17 4h3v3"/>',
+        person: '<circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m1-10 2 2 4-4"/>',
+        calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 11h18"/>',
+        video: '<rect x="3" y="5" width="12" height="14" rx="2"/><path d="m15 10 6-4v12l-6-4"/>',
+        grid: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+        message: '<path d="M21 11a8 8 0 0 1-8 8H7l-5 3 2-6a8 8 0 0 1-1-4 9 9 0 0 1 18-1Z"/><path d="M8 10h8m-8 4h5"/>',
+        mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+        heart: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+        bolt: '<path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/>',
+        shield: '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Zm-3 9 2 2 4-4"/>',
+        box: '<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Zm0 0 9 4.5 9-4.5M12 12v9"/>',
+        truck: '<path d="M2 6h11v10H2zM13 10h4l4 3v3h-3"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/>',
+        lamp: '<path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3 11v2h6v-2a6 6 0 0 0-3-11Z"/>',
+        close: '<path d="M6 6l12 12M18 6 6 18"/>', menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+        play: '<path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/>',
+        pause: '<path d="M9 5v14M15 5v14"/>'
+    };
+    const ic = (n) => `<svg class="icon" aria-hidden="true"><use href="#i-${esc(n in ICONS ? n : "check")}"/></svg>`;
+    const sprite = `<svg class="pp-defs" aria-hidden="true"><defs>${Object.keys(ICONS).map((k) => `<symbol id="i-${k}" viewBox="0 0 24 24">${ICONS[k]}</symbol>`).join("")}</defs></svg>`;
+
+    /* ---------- theme ---------- */
+    const vars = { bg: T.bg, surface: T.surface, text: T.text, muted: T.muted, accent: T.accent, "on-accent": T.onAccent, radius: T.radius, blue: T.blue, coral: T.coral, orange: T.orange, shade: T.shade, "font-display": T.fontDisplay, "font-body": T.fontBody };
+    Object.keys(vars).forEach((k) => app.style.setProperty("--pp-" + k, vars[k]));
+    document.documentElement.style.background = T.bg;
+    const BN = C.banner && C.banner.enabled !== false && (C.banner.items || []).length ? C.banner : null;
+    app.classList.toggle("has-banner", !!BN);
+    const fonts = document.getElementById("pp-fonts");
+    if (T.fontsHref) fonts.href = T.fontsHref; else fonts.remove();
+
+    /* ---------- head, social tags, structured data ---------- */
+    const setMeta = (attr, key, val) => { let el = document.head.querySelector("meta[" + attr + '="' + key + '"]'); if (!el) { el = document.createElement("meta"); el.setAttribute(attr, key); document.head.appendChild(el); } el.setAttribute("content", val); };
+    const pageUrl = C.site.url || location.href.split("#")[0];
+    document.title = C.meta.title;
+    setMeta("name", "description", C.meta.description);
+    setMeta("name", "theme-color", C.site.themeColor || T.bg);
+    setMeta("property", "og:title", C.meta.title);
+    setMeta("property", "og:site_name", B.legalName);
+    setMeta("property", "og:description", C.meta.description);
+    setMeta("property", "og:url", pageUrl);
+    setMeta("property", "og:locale", (C.site.locale || "en-US").replace("-", "_"));
+    if (C.meta.ogImage) { setMeta("property", "og:image", abs(C.meta.ogImage)); setMeta("name", "twitter:image", abs(C.meta.ogImage)); setMeta("property", "og:image:alt", C.product.name); }
+    if (C.site.url) { const l = document.createElement("link"); l.rel = "canonical"; l.href = C.site.url; document.head.appendChild(l); }
+    (function () {
+        const g = [
+            { "@type": "Organization", "@id": pageUrl + "#organization", name: B.legalName || C.brand.name, url: pageUrl, logo: abs(C.brand.logo.full), ...(B.email ? { email: B.email } : {}) },
+            { "@type": "WebSite", "@id": pageUrl + "#website", url: pageUrl, name: C.brand.name, inLanguage: C.site.locale, publisher: { "@id": pageUrl + "#organization" } },
+            { "@type": "WebPage", "@id": pageUrl + "#webpage", url: pageUrl, name: C.meta.title, description: C.meta.description, isPartOf: { "@id": pageUrl + "#website" }, ...(C.meta.ogImage ? { primaryImageOfPage: abs(C.meta.ogImage) } : {}) }
+        ];
+        if (C.price && C.price.amount != null && C.price.currency)
+            g.push({ "@type": "Product", name: C.product.name, description: C.meta.description, image: abs(C.meta.ogImage || C.hero.image), brand: { "@type": "Brand", name: C.brand.name }, offers: { "@type": "Offer", price: C.price.amount, priceCurrency: C.price.currency, availability: "https://schema.org/InStock", url: pageUrl } });
+        C.sections.filter((s) => s.type === "faq").forEach((s) => g.push({ "@type": "FAQPage", mainEntity: s.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }));
+        const ld = document.createElement("script"); ld.type = "application/ld+json"; ld.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": g }); document.head.appendChild(ld);
+    })();
+
+    /* ---------- small builders ---------- */
+    const buy = (large) => `<a class="pp-btn${large ? " pp-btn--lg" : ""}" href="${esc(C.cta.href)}" data-cta="buy"${C.cta.newTab ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(C.cta.label)}</a>`;
+    const ask = (large, val) => HQ ? `<button class="pp-btn pp-btn--ghost${large ? " pp-btn--lg" : ""}" type="button" data-inquiry="${esc(val || "general")}" aria-haspopup="dialog">${esc(I.buttonLabel)}</button>` : "";
+    const price = () => !C.price ? "" : `<p class="pp-price"><span class="pp-price__now">${esc(C.price.display)}</span>${C.price.compareAt ? `<s class="pp-price__was">${esc(C.price.compareAt)}</s>` : ""}${C.price.note ? `<span class="pp-price__note">${esc(C.price.note)}</span>` : ""}</p>`;
+    const tone = (s) => (s.tone === "surface" ? " pp-surface" : "");
+    const idA = (s) => (s.id ? ` id="${esc(s.id)}"` : "");
+    const head = (s, tag, center) => (s.eyebrow || s.title || s.lede) ? `<div class="pp-head${center ? " pp-head--center" : ""}">${s.eyebrow ? `<p class="pp-eyebrow">${esc(s.eyebrow)}</p>` : ""}${s.title ? `<${tag || "h2"} class="pp-h2">${br(s.title)}${s.accent ? `<br><span class="pp-accent">${esc(s.accent)}</span>` : ""}</${tag || "h2"}>` : ""}${s.lede ? `<p class="pp-lede">${rich(s.lede)}</p>` : ""}</div>` : "";
+    const sbtn = (b) => !b ? "" : b.inquiry != null ? (HQ ? `<button class="pp-btn" type="button" data-inquiry="${esc(b.inquiry)}" aria-haspopup="dialog">${esc(b.label)} ${ic("arrow")}</button>` : "") : `<a class="pp-btn" href="${esc(b.href)}">${esc(b.label)} ${ic("arrow")}</a>`;
+
+    const bannerHTML = BN ? `<div class="pp-banner" id="pp-banner" role="group" aria-label="Featured highlights"><div class="pp-banner__track"><ul class="pp-banner__group"></ul><ul class="pp-banner__group" aria-hidden="true"></ul></div><button class="pp-banner__pause" type="button" aria-pressed="false" aria-label="Pause scrolling banner"><span class="pp-bp-pause">${ic("pause")}</span><span class="pp-bp-play">${ic("play")}</span></button></div>` : "";
+
+    const parseYouTubeId = (rawUrl) => {
+        if (!rawUrl) return "";
+        const m = String(rawUrl).match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+        return m ? m[1] : "";
+    };
+
+    // Product video: supports raw video URL or YouTube/Vimeo URL/ID, with optional autoplay, loop, and mute while keeping full player controls.
+    const videoHTML = (v, bare) => {
+        if (!v) return "";
+        const ytId = v.type === "youtube" ? (v.id || parseYouTubeId(v.url)) : "";
+        const mediaId = v.type === "youtube" ? ytId : v.id;
+        if ((v.type === "file" || !v.type) ? !v.src : !mediaId) return "";
+        const ttl = esc(v.title || C.product.name + " video");
+        const auto = v.autoplay !== false;
+        const loop = v.loop !== false;
+        const muted = v.muted !== false;
+        let media = "";
+        if (v.type === "youtube") {
+            const qs = new URLSearchParams({
+                autoplay: auto ? "1" : "0",
+                mute: muted ? "1" : "0",
+                loop: loop ? "1" : "0",
+                ...(loop ? { playlist: mediaId } : {}),
+                rel: "0",
+                modestbranding: "1",
+                playsinline: "1"
+            });
+            media = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(mediaId)}?${qs.toString()}" title="${ttl}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+        } else if (v.type === "soundcloud") {
+      const scUrl = v.url || "https://soundcloud.com/demetrius-thomas-19";
+      const qs = new URLSearchParams({ url: scUrl, auto_play: auto ? "true" : "false", hide_related: "true", show_comments: "false", show_user: "true", show_reposts: "false", visual: "true", buying: "true", sharing: "true" });
+      media = `<iframe id="pp-soundcloud-player" src="https://w.soundcloud.com/player/?${qs.toString()}" title="${ttl}" allow="autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>`;
+    } else if (v.type === "vimeo") {
+            const qs = new URLSearchParams({
+                autoplay: auto ? "1" : "0",
+                muted: muted ? "1" : "0",
+                loop: loop ? "1" : "0",
+                dnt: "1"
+            });
+            media = `<iframe src="https://player.vimeo.com/video/${encodeURIComponent(mediaId)}?${qs.toString()}" title="${ttl}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+        } else {
+            media = `<video controls${auto ? " autoplay" : ""}${loop ? " loop" : ""}${muted ? " muted" : ""} playsinline preload="metadata"${v.poster ? ` poster="${esc(v.poster)}"` : ""} aria-label="${ttl}">${v.webm ? `<source src="${esc(v.webm)}" type="video/webm">` : ""}<source src="${esc(v.src)}" type="video/mp4">${(v.tracks || []).map((t) => `<track kind="captions" src="${esc(t.src)}" srclang="${esc(t.lang)}" label="${esc(t.label)}"${t.default ? " default" : ""}>`).join("")}Your browser can’t play this video. <a href="${esc(v.src)}">Download it</a>.</video>`;
+        }
+        return `<div class="pp-vcard${bare ? " is-bare" : ""}">${v.label || v.tag ? `<div class="pp-vcard__head"><span class="pp-small">${esc(v.label || "")}</span>${v.tag ? `<span class="pp-tag">${esc(v.tag)}</span>` : ""}</div>` : ""}<div class="pp-video">${media}</div>${v.caption ? `<p class="pp-vcard__cap">${esc(v.caption)}</p>` : ""}</div>`;
+    };
+
+    /* ---------- sections (each: a padded band, one wrap, evenly stacked children) ---------- */
+    const R = {
+        split: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-split${s.imageSide === "left" ? " is-left" : ""}"><div class="pp-textcol">${head(s)}${s.body ? `<p class="pp-lede">${rich(s.body)}</p>` : ""}${s.items ? `<dl class="pp-items">${s.items.map((i) => `<div class="pp-items__row"><dt>${esc(i.title)}</dt><dd>${esc(i.text)}</dd></div>`).join("")}</dl>` : ""}</div><figure class="pp-split__media"><img src="${esc(s.image)}" alt="${esc(s.imageAlt)}" loading="lazy" decoding="async"></figure></div></section>`,
+        quote: (s) => `<section${idA(s)} class="pp-section pp-quote">${s.image ? `<img class="pp-quote__bg" src="${esc(s.image)}" alt="" loading="lazy" decoding="async">` : ""}<div class="pp-wrap pp-quote__inner"><blockquote>${esc(s.quote)}</blockquote>${s.body ? `<p class="pp-lede">${rich(s.body)}</p>` : ""}</div></section>`,
+        video: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-narrow pp-stack">${head(s)}${videoHTML(s.video, true)}</div></section>`,
+        features: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-stack">${head(s)}<div class="pp-features">${s.items.map((i) => `<div class="pp-features__item">${i.icon ? ic(i.icon) : ""}<h3>${esc(i.title)}</h3><p>${esc(i.text)}</p></div>`).join("")}</div></div></section>`,
+        steps: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-stack">${head(s)}<ol class="pp-steps">${s.items.map((i, n) => `<li><span class="pp-stepnum">${String(n + 1).padStart(2, "0")}</span>${i.icon ? ic(i.icon) : ""}<h3>${esc(i.title)}</h3><p>${esc(i.text)}</p></li>`).join("")}</ol></div></section>`,
+        plans: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-stack">${head(s, "h2", true)}${s.groups.map((g) => `<div class="pp-plangroup">${g.title ? `<h3>${esc(g.title)}</h3>` : ""}<div class="pp-plangrid">${g.plans.map((p) => `<article class="pp-plan${p.featured ? " is-featured" : ""}"><p class="pp-kicker">${esc(p.kicker)}</p><h3 class="pp-plan__name">${esc(p.name)}</h3><p class="pp-plan__price">${esc(p.price)}<span>${esc(p.per || "")}</span></p>${p.priceLabel ? `<p class="pp-plan__label">${esc(p.priceLabel)}</p>` : ""}${p.highlight ? `<p class="pp-plan__hl"><span>${esc(p.highlight.label)}</span><strong>${esc(p.highlight.value)}</strong><span>${esc(p.highlight.sub || "")}</span></p>` : ""}<ul>${(p.bullets || []).map((b) => `<li>${esc(b)}</li>`).join("")}</ul>${p.addon ? `<div class="pp-plan__addon"><p>${esc(p.addon.status || "")}</p><strong>${esc(p.addon.title)}</strong><p>${esc(p.addon.text || "")}</p></div>` : ""}${p.href ? `<a class="pp-btn" href="${esc(p.href)}" data-cta="plan"${/^https?:/.test(p.href) ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(p.buttonLabel || C.cta.label)} ${ic("arrow")}</a>` : sbtn({ label: p.buttonLabel || I.buttonLabel, inquiry: p.id })}</article>`).join("")}</div></div>`).join("")}${s.note ? `<p class="pp-plannote">${rich(s.note)}</p>` : ""}</div></section>`,
+        outline: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-twocol"><div class="pp-textcol">${head(s)}${(s.paragraphs || []).map((p) => `<p class="pp-lede">${rich(p)}</p>`).join("")}</div><div class="pp-panel"><h3>${esc(s.panel.title)}</h3><ol>${s.panel.items.map((i) => `<li><strong>${esc(i.title)}</strong><span>${esc(i.text)}</span></li>`).join("")}</ol></div></div></section>`,
+        resources: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-twocol"><div class="pp-textcol pp-sticky">${head(s)}${s.body ? `<p class="pp-lede">${rich(s.body)}</p>` : ""}${sbtn(s.button)}${s.buttonNote ? `<p class="pp-micro">${esc(s.buttonNote)}</p>` : ""}</div><div class="pp-res">${s.items.map((i, n) => `<article><span class="pp-num">${String(n + 1).padStart(2, "0")}</span><div><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p></div></article>`).join("")}${s.note ? `<p class="pp-resnote">${ic("check")} ${esc(s.note)}</p>` : ""}</div></div></section>`,
+        columns: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-stack">${head(s)}<div class="pp-columns">${s.columns.map((c) => `<div class="pp-colbox"><h3 class="pp-h3">${esc(c.title)}</h3>${c.intro ? `<p class="pp-muted">${esc(c.intro)}</p>` : ""}<ul class="pp-list">${c.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`,
+        specs: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-narrow pp-stack">${head(s)}<dl class="pp-specs">${s.rows.map((r) => `<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl></div></section>`,
+        reviews: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-stack">${head(s)}<div class="pp-reviews">${s.items.map((r) => `<figure><blockquote>${esc(r.quote)}</blockquote><figcaption>${esc(r.name)}${r.detail ? ` <span class="pp-muted">· ${esc(r.detail)}</span>` : ""}</figcaption></figure>`).join("")}</div></div></section>`,
+        faq: (s) => `<section${idA(s)} class="pp-section${tone(s)}"><div class="pp-wrap pp-twocol"><div class="pp-textcol pp-sticky">${head(s)}</div><div class="pp-faqlist">${s.items.map((f) => `<details><summary>${esc(f.q)}<span aria-hidden="true">+</span></summary><p>${rich(f.a)}</p></details>`).join("")}</div></div></section>`
+    };
+
+    /* ---------- policies ---------- */
+  const policies = (function () {
+    return [
+      { id: "privacy", title: "Privacy Policy", blocks: [
+        ["Independent Marketing Website", "This web page was designed to provide independent marketing services to provide brand discovery and business opportunities. This site utilizies a pleothera of web applications powered by 3rd-party companies to assist clientele with order processes, receiving payments, or provide support/services."],
+        ["Featured Content and Link Disclaimer", "Any and all featured content shown are from the business and or individual's respected source platform(s). Loading or using may allow for clientele platforms to receive technical information and apply its own cookies, privacy settings, and terms. Following links or interacting with these entities is governed by there policies."],
+        ["Contact", "For questions, use contact details the client has published on their official channels."]
+      ] },
+      { id: "terms", title: "Terms & Use", blocks: [
+        ["Self-checkout Services", "This page provides software services for business commerce purposes allowing clientele the option to sell from digital products, professional services, merchandise, subscriptions, or physical goods. Any transactions of any kind are handled on behalf of the client and is governed by the relevant service terms."],
+        ["Third-party platform", "3rd-party platforms and its contents are third-party services. Their availability, media, features, and account requirements are controlled by company and the client."],
+        ["Intellectual property", "The client and their respective rights holders retain all rights in the media content, titles, artwork, recordings, and identity. Other client associated platform’s  name, logos, and media are owned by their respective rights holders. This page uses the official brand embed and links for discovery; it does not claim ownership, grant a license, or imply endorsement, sponsorship, or affiliation."],
+        ["Respectful use", "Please DO NOT copy, download, redistribute, modify, or commercially exploit music or artwork unless you have permission from the rights holder or a license that allows it. Follow the brand’s Terms of Use and the client’s stated permissions."],
+        ["Changes", "Page descriptions are based on publicly visible information on the details specifying the campaign promotion of the client and can change as the client updates their brand page. Hosted on Aisle Shop News marketing website storefront."]
+      ] },
+      { id: "shipping", title: "Shipping & Delivery", blocks: [["Physical Goods", "Should physical goods be sold average estimated delivieires can vary by state destinations, processing times, carrier/method, delivery estimates, full shipping costs, customs/taxes, tracking, and loss/damage process. Identify the seller or fulfillment partner responsible to get an estimate. We DO NOT promise a delivery time."], ["Digital Delivery", "All digital purchases made are instantenously accessible once a payment has been successfully verified and approved. We DO NOT provide unverified digital product downloads."], ["Services and Bookings", "Should clients offer booking services all state service scope, availability, schedule/location, lead time, deliverables, rescheduling/cancellation terms, and when a booking becomes confirmed by a service request form."]] },
+      { id: "returns", title: "Purchases & Support", blocks: [["Checkout Services", "To assist clients and busnesses on handling payments we provide payment processing services utilizing 3rd-party fintech company software application systems which is managed and handled by our IT support partners. All other details of the storefront operator, seller/merchant of record, payment provider, payment/collection role, full price and currency, applicable taxes and shipping, delivery expectations, refund/cancellation terms, and support responsibility before payment is authorized."], ["Payment architecture", "Aisle Shop News uses valid point-of-sale provider-approved hosted checkout or payment link service providers. This standalone HTML does not collect card numbers, store any payment credentials, create secure payment sessions, or verify transactions."], ["Verification and Fulfillment", "To better assist custom payment integration we asseble secure server via interlink creation backed by authoritative provider verification. Handle successful, failed, pending, refunded, and disputed payments. Fulfill only after verified payment confirmation; we do not treat a browser redirect or form request as proof of payment."]] },
+      { id: "warranty", title: "Content Disclaimer", blocks: [["Browsing and Wellbeing", "Any and all forms of media content advertised on Aisle Shop News marketing site is solely a platform for supporting the commerce and e-commerce spaces whether it be for busines and/or personal purposes, this page does not make any promises of financial gain, medical claims and the content is not to be substituted as professional advice."], ["Accuracy", "Media, details, and product information reflect the linked brand's page when reviewed and may change."]] },
+      { id: "cookies", title: "Cookies & Third Parties", blocks: [["Brand Embed", "The brand media may use cookies or similar technologies and may collect technical or usage information under it’s own privacy and cookie policies."], ["Your choices", "You can choose not to use the media and instead open the brand page directly. Browser settings and brand controls govern third-party cookies and playback."]] },
+      { id: "accessibility", title: "Accessibility", blocks: [["Page Features", "The following template was designed in mind to provide responsive layouts, keyboard focus styles, skip navigation, and reduced-motion support. The embedded brand media is supplied by a third party; its accessibility features are controlled by the brand."], ["Feedback", "This site was designed and is operated by MicroBurstMedia, a digital marketing network & AI tech startup for business service inquiries contact via email: microburstmediasolutions@outlook.com."]] },
+      { id: "disclaimer", title: "Independent Page Disclaimer", blocks: [["Affiliation", "This website is an independent promotional listing platform and is a generic marketing website. No affiliation, sponsorship, or endorsement by any brands is implied. Should you come across any affiliate disclaimers we may earn a small commission after a successful purchase."], ["Rights and permissions", "All forms of media(audio, video, image etc.), recordings, artwork, names, trademarks and patents remain the property of their respective owners. Use the official media and source links; obtain permission from the rights holder before any reuse."]] }
+    ];
+  })();
+    const polHTML = (p) => `<h2 id="policy-title" tabindex="-1">${esc(p.title)}</h2><p class="pp-muted">Last updated ${esc(B.updated)}</p>` + p.blocks.map((b) => `<h3>${esc(b[0])}</h3>` + (Array.isArray(b[1]) ? `<ul>${b[1].map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p>${esc(b[1])}</p>`)).join("");
+
+    /* ---------- inquiry options ---------- */
+    const planOpts = [];
+    C.sections.forEach((s) => s.type === "plans" && s.groups.forEach((g) => g.plans.forEach((p) => { p.id = p.id || slug(p.name); planOpts.push(`<option value="${esc(p.id)}">${esc(p.name + (p.price ? " - " + p.price + (p.per || "") : ""))}</option>`); })));
+    const topicOpts = (I.topics || []).map((t) => `<option value="${esc(t.value)}">${esc(t.label)}</option>`).join("") + (planOpts.length ? `<optgroup label="Options">${planOpts.join("")}</optgroup>` : "");
+
+    /* ---------- page ---------- */
+    const hero = C.hero, vid = videoHTML(hero.video);
+    const body = C.sections.map((s) => { const f = R[s.type]; if (!f) return ""; const h = f(s); return T.reveal && s.type !== "quote" ? `<div class="pp-reveal">${h}</div>` : h; }).join("");
+    const fin = C.finalCta;
+
+    app.innerHTML = sprite + `
+    <a class="pp-skip" href="#main">Skip to content</a>
+    <header class="pp-header" id="pp-header">${BN && BN.position === "above" ? bannerHTML : ""}<div class="pp-wrap pp-header__in">
+        <a class="pp-logo" href="#top"><img src="${esc(C.brand.logo.mark)}" alt="${esc(C.brand.name)}" width="240" height="194"></a>
+        <nav class="pp-links" id="pp-links" aria-label="Main navigation">${(C.nav || []).map((n) => `<a href="${esc(n.href)}">${esc(n.label)}</a>`).join("")}${buy(false)}</nav>
+        ${C.account ? `<a class="pp-account" href="${esc(C.account.href)}">${esc(C.account.label)} ${ic("arrow")}</a>` : ""}
+        <button class="pp-menu-btn" type="button" id="pp-menu" aria-expanded="false" aria-controls="pp-links" aria-label="Menu">${ic("menu")}</button>
+    </div>${BN && BN.position !== "above" ? bannerHTML : ""}</header>
+
+    <main id="main"><span id="top"></span>
+    <section class="pp-hero${vid ? " has-media" : hero.align === "left" ? " is-left" : ""}" id="pp-hero" aria-labelledby="hero-title">
+        <img class="pp-hero__img" src="${esc(hero.image)}" alt="" aria-hidden="true" fetchpriority="high"><div class="pp-hero__shade"></div>
+        <div class="pp-wrap pp-hero__grid">
+            <div class="pp-hero__copy">
+                ${hero.eyebrow ? `<p class="pp-eyebrow">${esc(hero.eyebrow)}</p>` : ""}
+                <h1 id="hero-title">${br(hero.headline)}</h1>
+                <p class="pp-hero__sub">${rich(hero.subhead)}</p>
+                ${hero.offer ? `<p class="pp-offer">${rich(hero.offer)}</p>` : ""}
+                <div class="pp-actions">${buy(true)}${ask(true)}</div>
+                ${hero.microcopy || C.cta.secondary ? `<div class="pp-meta">${hero.microcopy ? `<p class="pp-micro">${esc(hero.microcopy)}</p>` : ""}${C.cta.secondary ? `<a class="pp-quiet" href="${esc(C.cta.secondary.href)}">${esc(C.cta.secondary.label)} <span aria-hidden="true"></span></a>` : ""}</div>` : ""}
+                ${price()}
+            </div>
+            ${vid}
+        </div>
+    </section>
+    ${C.strip && C.strip.length ? `<ul class="pp-strip" aria-label="Highlights">${C.strip.map((x) => `<li>${ic("check")}<span>${esc(x)}</span></li>`).join("")}</ul>` : ""}
+    ${body}
+    <section class="pp-section pp-final" id="get-started" aria-labelledby="final-title"><div class="pp-wrap">
+        ${fin.eyebrow ? `<p class="pp-eyebrow">${esc(fin.eyebrow)}</p>` : ""}
+        <h2 class="pp-h2" id="final-title">${br(fin.headline)}${fin.accent ? `<br><span class="pp-accent">${esc(fin.accent)}</span>` : ""}</h2>
+        ${fin.body ? `<p class="pp-lede">${rich(fin.body)}</p>` : ""}
+        <div class="pp-actions">${buy(true)}${ask(true)}</div>
+        ${fin.microcopy ? `<p class="pp-micro">${esc(fin.microcopy)}</p>` : ""}${price()}
+    </div></section>
+    </main>
+
+    <footer class="pp-footer"><div class="pp-wrap">
+        <div class="pp-footer__top">
+            <a class="pp-flogo" href="#top"><img src="${esc(C.brand.logo.full)}" alt="${esc(C.brand.logo.alt)}" width="560" height="446" loading="lazy" decoding="async"></a>
+            <nav aria-label="Policies">${policies.map((p) => `<button class="pp-flink" type="button" data-policy="${p.id}" aria-haspopup="dialog">${esc(p.title)}</button>`).join("")}</nav>
+        </div>
+        <div class="pp-footer__bot"><span>© ${new Date().getFullYear()} ${esc(B.legalName)}. All rights reserved.</span>${B.email ? `<a href="mailto:${esc(B.email)}" class="pp-flink">${esc(B.email)}</a>` : ""}</div>
+        ${B.marketplace === "Amazon" ? `<p class="pp-fine">Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</p>` : ""}
+        <p class="pp-fine">This independent media production campaign, which hosts the following forms of media here remain with their respective holders. This web design template is managed, and operated by MicroBurstMedia, a digital marketing network & AI tech startup.</p>
+    </div></footer>
+
+    <aside class="pp-bar" id="pp-bar" aria-label="Quick purchase"><span class="pp-bar__name">${esc(C.product.name)}</span>${C.price ? `<span class="pp-muted">${esc(C.price.display)}</span>` : ""}${HQ ? `<button class="pp-btn pp-btn--ghost" type="button" data-inquiry="general" aria-haspopup="dialog">Ask</button>` : ""}${buy(false)}</aside>
+
+    ${HQ ? `<dialog id="inq-dialog" aria-labelledby="inq-title" aria-describedby="inq-desc">
+        <button class="pp-dlg__x" type="button" data-close aria-label="Close">${ic("close")}</button>
+        <div class="pp-dlg__in"><div id="inq-form-wrap">
+            <p class="pp-eyebrow">Contact</p><h2 id="inq-title">${esc(I.title)}</h2><p id="inq-desc">${esc(I.intro)}</p>
+            <form class="pp-form" id="inq-form" novalidate>
+                <div class="pp-field"><label for="f-name">Full name</label><input id="f-name" name="fullName" autocomplete="name" maxlength="120" required autofocus></div>
+                <div class="pp-row">
+                    <div class="pp-field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+                    <div class="pp-field"><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+                </div>
+                <div class="pp-field"><label for="f-topic">What can we help with?</label><select id="f-topic" name="topic" required>${topicOpts}</select></div>
+                ${I.extra ? `<div class="pp-field"><label for="f-extra">${esc(I.extra.label)}</label><input id="f-extra" name="${esc(I.extra.name)}" maxlength="80"${I.extra.required ? " required" : ""}></div>` : ""}
+                <div class="pp-field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" maxlength="2000" required></textarea></div>
+                <div class="pp-hp" aria-hidden="true"><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+                <p class="pp-err" id="inq-err" role="alert" hidden></p>
+                <button class="pp-btn pp-btn--lg" type="submit" id="inq-submit">${esc(I.submitLabel)} ${ic("arrow")}</button>
+                <p class="pp-form-note">We’ll use these details only to reply to you. See our <button type="button" data-policy="privacy">Privacy Policy</button>.</p>
+            </form></div>
+            <div class="pp-ok" id="inq-ok" tabindex="-1" hidden><span class="pp-ok__icon">${ic("check")}</span><h2>Message sent.</h2><p id="inq-ok-msg"></p><button class="pp-btn" type="button" data-close>Back to the site</button></div>
+        </div></dialog>` : ""}
+
+    <dialog id="policy-dialog" class="pp-pd" aria-labelledby="policy-title">
+        <button class="pp-dlg__x" type="button" data-close aria-label="Close policies">${ic("close")}</button>
+        <div class="pp-pd__shell">
+            <div class="pp-pd__nav"><p class="pp-eyebrow">Policies</p><div role="tablist" aria-orientation="vertical" aria-label="Policies">${policies.map((p) => `<button class="pp-pd__tab" role="tab" type="button" id="pt-${p.id}" data-ptab="${p.id}" aria-controls="policy-body" aria-selected="false" tabindex="-1">${esc(p.title)}</button>`).join("")}</div></div>
+            <div class="pp-pd__body" id="policy-body" role="tabpanel" tabindex="0"></div>
+        </div>
+    </dialog>`;
+
+    if (/example\.com/.test(B.email || "")) console.warn("[Product page] business.email is still a placeholder. Replace it in CONFIG before publishing.");
+
+    /* SoundCloud controls are provided by the official embed; request looping when the player is ready. */
+  if (hero.video && hero.video.type === "soundcloud" && hero.video.loop !== false) {
+    const scFrame = document.getElementById("pp-soundcloud-player");
+    if (scFrame) {
+      const initSoundCloudLoop = () => {
+        if (!window.SC || !window.SC.Widget) return;
+        const widget = window.SC.Widget(scFrame);
+        widget.bind(window.SC.Widget.Events.READY, () => widget.setLoop(true));
+      };
+      if (window.SC && window.SC.Widget) initSoundCloudLoop();
+      else { const api = document.createElement("script"); api.src = "https://w.soundcloud.com/player/api.js"; api.onload = initSoundCloudLoop; document.head.appendChild(api); }
+    }
+  }
+  /* ---------- behavior ---------- */
+    const $ = (s, r) => (r || app).querySelector(s), $$ = (s, r) => Array.from((r || app).querySelectorAll(s));
+    const html = document.documentElement;
+
+    // decorative background photos: if one is missing, hide it (never show broken-image text)
+    $$(".pp-hero__img,.pp-quote__bg").forEach((img) => { const hide = () => { img.style.display = "none"; }; if (img.complete && img.naturalWidth === 0) hide(); else img.addEventListener("error", hide); });
+
+    // dialogs
+    const dlgOpen = (d, from) => { d._from = from || document.activeElement; if (d.open) return; if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", ""); html.classList.add("pp-lock"); };
+    $$("dialog").forEach((d) => {
+        d.addEventListener("close", () => {
+            if (!$$("dialog[open]").length) html.classList.remove("pp-lock");
+            if (d.id === "policy-dialog" && location.hash.indexOf("#policy-") === 0) history.replaceState(null, "", location.pathname + location.search);
+            if (d._from && d._from.focus) d._from.focus();
+        });
+        d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+        $$("[data-close]", d).forEach((b) => b.addEventListener("click", () => d.close()));
+    });
+
+    // policy popup (tabs + deep links)
+    const pd = $("#policy-dialog"), pb = $("#policy-body"), tabs = $$("[data-ptab]");
+    function showPolicy(id, push) {
+        const p = policies.find((x) => x.id === id) || policies[0];
+        tabs.forEach((t) => { const on = t.dataset.ptab === p.id; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
+        const cur = document.getElementById("pt-" + p.id); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest", inline: "center" });
+        pb.setAttribute("aria-labelledby", "pt-" + p.id); pb.innerHTML = polHTML(p); pb.scrollTop = 0;
+        if (push) history.replaceState(null, "", "#policy-" + p.id);
+    }
+    function openPolicy(id, from) { showPolicy(id, true); dlgOpen(pd, from); }
+    tabs.forEach((t, i) => {
+        t.addEventListener("click", () => showPolicy(t.dataset.ptab, true));
+        t.addEventListener("keydown", (e) => {
+            const k = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+            if (k) { e.preventDefault(); const n = tabs[(i + k + tabs.length) % tabs.length]; n.focus(); showPolicy(n.dataset.ptab, true); }
+            if (e.key === "Home") { e.preventDefault(); tabs[0].focus(); showPolicy(tabs[0].dataset.ptab, true); }
+            if (e.key === "End") { e.preventDefault(); tabs[tabs.length - 1].focus(); showPolicy(tabs[tabs.length - 1].dataset.ptab, true); }
+        });
+    });
+    const fromHash = () => { if (location.hash.indexOf("#policy-") === 0) { showPolicy(location.hash.slice(8), false); dlgOpen(pd, document.body); } else if (pd.open) pd.close(); };
+    window.addEventListener("hashchange", fromHash); fromHash();
+
+    // inquiry popup + form
+    const idlg = $("#inq-dialog");
+    if (idlg) {
+        const form = $("#inq-form"), err = $("#inq-err"), sub = $("#inq-submit"), okBox = $("#inq-ok"), wrap = $("#inq-form-wrap"), topic = $("#f-topic");
+        const subLabel = sub.innerHTML;
+        const reset = () => { form.reset(); err.hidden = true; $$("[aria-invalid]", form).forEach((x) => x.removeAttribute("aria-invalid")); wrap.hidden = false; okBox.hidden = true; };
+        const openInq = (val, from) => { reset(); if (val && $("option[value='" + val.replace(/'/g, "") + "']", topic)) topic.value = val; dlgOpen(idlg, from); };
+        form.addEventListener("invalid", (e) => e.target.setAttribute("aria-invalid", "true"), true);
+        form.addEventListener("input", (e) => { if (e.target.validity && e.target.validity.valid) e.target.removeAttribute("aria-invalid"); });
+        const done = (msg) => { $("#inq-ok-msg").textContent = msg; wrap.hidden = true; okBox.hidden = false; okBox.focus(); };
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault(); err.hidden = true;
+            if (!form.checkValidity()) { const bad = $(":invalid", form); err.textContent = "Please check the highlighted field" + (bad && bad.labels && bad.labels[0] ? " (" + bad.labels[0].textContent.replace(/\s*\(.*\)/, "") + ")" : "") + "."; err.hidden = false; if (bad) bad.focus(); return; }
+            const data = Object.fromEntries(new FormData(form).entries());
+            if (data.website) { done("Thanks. We’ve received your message."); return; }
+            delete data.website; data.page = location.href.split("#")[0]; data.product = C.product.name;
+            sub.disabled = true; sub.textContent = "Sending…";
+            try {
+                if (I.endpoint) {
+                    const r = await fetch(I.endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
+                    if (!r.ok) throw new Error("bad status");
+                    done("Thank you, " + (data.fullName || "friend") + ". We’ve received your message and will reply to " + data.email + ".");
+                } else {
+                    const lines = ["Name: " + data.fullName, "Email: " + data.email, data.phone ? "Phone: " + data.phone : "", "Topic: " + (topic.options[topic.selectedIndex] || {}).text, I.extra && data[I.extra.name] ? I.extra.label.replace(/\s*\(.*\)/, "") + ": " + data[I.extra.name] : "", "", data.message].filter((x, i) => x || i === 5);
+                    location.href = "mailto:" + B.email + "?subject=" + encodeURIComponent(C.product.name + " inquiry") + "&body=" + encodeURIComponent(lines.join("\n"));
+                    done("Your email app should open with your message ready to send. If nothing opens, write to " + B.email + ".");
+                }
+            } catch (x) { err.textContent = "We couldn’t send that just now. Please try again, or email " + B.email + " directly."; err.hidden = false; }
+            finally { sub.disabled = false; sub.innerHTML = subLabel; }
+        });
+        app.__openInq = openInq;
+    }
+
+    document.addEventListener("click", (e) => {
+        const t = e.target.closest("[data-inquiry],[data-policy]"); if (!t || !app.contains(t)) return;
+        e.preventDefault();
+        if (t.hasAttribute("data-policy")) openPolicy(t.dataset.policy, t);
+        else if (app.__openInq) app.__openInq(t.dataset.inquiry, t);
+    });
+
+    // product video: YouTube/Vimeo load on click if facade is used; self-hosted file falls back gracefully if it can't load
+    $$("[data-video]").forEach((b) => b.addEventListener("click", () => {
+        const id = encodeURIComponent(b.dataset.id), yt = b.dataset.video === "youtube";
+        const f = document.createElement("iframe");
+        f.src = yt ? "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&mute=1&loop=1&playlist=" + id + "&rel=0&modestbranding=1&playsinline=1" : "https://player.vimeo.com/video/" + id + "?autoplay=1&muted=1&loop=1&dnt=1";
+        f.title = b.dataset.title; f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+        b.replaceWith(f); f.focus();
+    }));
+    $$(".pp-video video").forEach((v) => {
+        if (v.hasAttribute("autoplay")) v.play().catch(() => {});
+        const srcs = v.querySelectorAll("source"), last = srcs[srcs.length - 1];
+        v.addEventListener("error", (e) => {
+            if (e.target !== v && e.target !== last) return;
+            const fb = document.createElement("div"); fb.className = "pp-video__fallback";
+            const po = v.getAttribute("poster");
+            fb.innerHTML = (po ? '<img src="' + esc(po) + '" alt="" onerror="this.remove()">' : "") + "<p>This video isn’t available right now. Please check back soon.</p>";
+            v.replaceWith(fb);
+        }, true);
+    });
+
+    // banner: seamless marquee. Each group holds enough copies of the items to be wider than the screen,
+    // and the second group is an exact twin, so what leaves on the left is what enters on the right.
+    if (BN) {
+        const bn = $("#pp-banner"), groups = $$(".pp-banner__group", bn), track = $(".pp-banner__track", bn), pauseBtn = $(".pp-banner__pause", bn);
+        const set = BN.items.map((t) => "<li>" + esc(t) + "</li>").join("");
+        const speed = Math.max(10, Number(BN.speed) || 45);
+        let lastW = 0;
+        const buildBanner = () => {
+            groups[0].innerHTML = set;
+            const setW = groups[0].getBoundingClientRect().width || 1;
+            const copies = Math.max(1, Math.ceil(bn.clientWidth / setW));
+            let h = "";
+            for (let k = 0; k < copies; k++) h += set.replace(/<li>/g, k ? '<li data-rep aria-hidden="true">' : "<li>");
+            groups.forEach((g) => { g.innerHTML = h; });
+            track.style.setProperty("--pp-banner-dur", (groups[0].getBoundingClientRect().width / speed).toFixed(2) + "s");
+            lastW = bn.clientWidth;
+        };
+        buildBanner();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(buildBanner);
+        let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (Math.abs(bn.clientWidth - lastW) > 40) buildBanner(); }, 200); });
+        pauseBtn.addEventListener("click", () => { const p = bn.classList.toggle("is-paused"); pauseBtn.setAttribute("aria-pressed", String(p)); pauseBtn.setAttribute("aria-label", p ? "Play scrolling banner" : "Pause scrolling banner"); });
+    }
+
+    // header: stuck state, mobile menu, scrollspy
+    const hdr = $("#pp-header"), menu = $("#pp-menu");
+    const stick = () => hdr.classList.toggle("is-stuck", window.scrollY > 24); stick();
+    window.addEventListener("scroll", stick, { passive: true });
+    menu.addEventListener("click", () => { const o = hdr.classList.toggle("is-open"); menu.setAttribute("aria-expanded", o); });
+    $$("#pp-links a").forEach((a) => a.addEventListener("click", () => { hdr.classList.remove("is-open"); menu.setAttribute("aria-expanded", "false"); }));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && hdr.classList.contains("is-open")) { hdr.classList.remove("is-open"); menu.setAttribute("aria-expanded", "false"); menu.focus(); } });
+
+    // FAQ: one open at a time
+    $$(".pp-faqlist details").forEach((d, _, all) => d.addEventListener("toggle", () => { if (d.open) all.forEach((o) => { if (o !== d) o.open = false; }); }));
+
+    if (!("IntersectionObserver" in window)) return;
+    app.classList.add("pp-js");
+    const rv = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-in"); rv.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    $$(".pp-reveal").forEach((el) => rv.observe(el));
+
+    const links = $$("#pp-links a[href^='#']"), spy = new Map();
+    links.forEach((a) => { const el = document.getElementById(a.getAttribute("href").slice(1)); if (el) spy.set(el, a); });
+    const so = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { links.forEach((l) => l.removeAttribute("aria-current")); const a = spy.get(en.target); if (a) a.setAttribute("aria-current", "true"); } }), { rootMargin: "-45% 0px -50% 0px" });
+    spy.forEach((_, el) => so.observe(el));
+
+    const bar = $("#pp-bar");
+    new IntersectionObserver(([en]) => { bar.classList.toggle("is-on", !en.isIntersecting); if (en.isIntersecting) links.forEach((l) => l.removeAttribute("aria-current")); bar.setAttribute("aria-hidden", String(en.isIntersecting)); }).observe($("#pp-hero"));
+})();
+</script>
+</body>
+</html>
